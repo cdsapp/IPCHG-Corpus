@@ -20,3 +20,10 @@ ver0_7b:
 
 ver0_8:
 *	replaced ascii characters in some MHG texts with more accurate UTF characters (all NHG texts have UTF characters)
+
+ver0_9:
+*	split compound sentences such as IP-MAT-CONJ into separate sentence tokens
+
+ver1_0:
+*	production release
+*	many annotation errors and inconsistencies have been corrected, but lemmatization has not yet been corrected
